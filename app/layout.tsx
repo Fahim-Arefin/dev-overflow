@@ -1,10 +1,10 @@
-import type { Metadata } from "next";
-import "./globals.css";
-import localFont from "next/font/local";
+import { Toaster } from "@/components/ui/toast";
 import ThemeProvider from "@/context/Theme";
-import { Geist } from "next/font/google";
 import { cn } from "@/lib/utils";
-import Navbar from "@/components/Navbar/Navbar";
+import type { Metadata } from "next";
+import { Geist } from "next/font/google";
+import localFont from "next/font/local";
+import "./globals.css";
 
 const geist = Geist({ subsets: ["latin"], variable: "--font-sans" });
 
@@ -48,9 +48,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           enableSystem
           disableTransitionOnChange
         >
-          <Navbar />
+          {/* <Suspense fallback={null}>
+            <AuthSessionProvider>{children}</AuthSessionProvider>
+          </Suspense> */}
           {children}
         </ThemeProvider>
+        <Toaster />
       </body>
     </html>
   );
