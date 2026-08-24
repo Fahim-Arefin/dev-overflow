@@ -1,10 +1,6 @@
-import SignInContent from "@/components/auth/SignInContent";
-import { Suspense } from "react";
+import { signInWithCredentials } from "@/actions/auth/auth";
+import AuthForm from "@/components/Form/AuthForm";
 
 export default function SignIn() {
-  return (
-    <Suspense fallback={<div>Loading...</div>}>
-      <SignInContent />
-    </Suspense>
-  );
+  return <AuthForm mode="sign-in" action={signInWithCredentials} />;
 }

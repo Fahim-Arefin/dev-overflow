@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import Theme from "./Theme";
+import MobileNavbar from "./MobileNavbar";
 
 function Navbar() {
   return (
@@ -19,6 +20,7 @@ function Navbar() {
       <p>Global Search</p>
       <div className="flex-between gap-5">
         <Theme />
+        <MobileNavbar />
       </div>
     </nav>
   );

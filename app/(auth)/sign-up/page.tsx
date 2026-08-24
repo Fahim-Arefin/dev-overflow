@@ -1,7 +1,8 @@
-import React from "react";
+import { signUpWithCredentials } from "@/actions/auth/auth";
+import AuthForm from "@/components/Form/AuthForm";
 
 function SignUp() {
-  return <div>SignUp</div>;
+  return <AuthForm mode="sign-up" action={signUpWithCredentials} />;
 }
 
 export default SignUp;
